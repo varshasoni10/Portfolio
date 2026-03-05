@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Award, ShieldCheck, Database, Layout } from 'lucide-react';
 import sqlCert from '../assets/certifications/sql.png';
+import reactCert from '../assets/certifications/react-certificate.png';
 
 const Certifications = () => {
     const certs = [
@@ -31,7 +32,7 @@ const Certifications = () => {
             issuer: "HackerRank",
             icon: <Layout className="text-accent" />,
             color: "indigo",
-            image: null
+            image: reactCert
         }
     ];
 
